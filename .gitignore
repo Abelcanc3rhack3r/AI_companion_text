@@ -1,0 +1,10 @@
+.env
+user_memory.json
+token_usage.json
+server.log
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+AICompanion-standalone.zip

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My AI Companion</title>
+  <link rel="stylesheet" href="/assets/style.css" />
+</head>
+<body>
+  <section id="config-panel">
+    <h1 id="main-title">My AI Companion</h1>
+    <div id="status-line">
+      <span id="gemini-status-dot"></span>
+      <span id="gemini-status-text">checking backend...</span>
+    </div>
+    <div id="token-budget-line">
+      <progress id="token-budget-bar" max="1000000" value="0"></progress>
+      <span id="token-budget-text"></span>
+    </div>
+    <div id="stat-bars">
+      <label>Happiness <progress id="happiness-bar" max="10" value="5"></progress></label>
+      <label>Patience <progress id="patience-bar" max="10" value="5"></progress></label>
+    </div>
+  </section>
+
+  <section id="avatar-stage">
+    <img id="avatar-img" src="/images/neutral.svg" alt="companion avatar" />
+  </section>
+
+  <section id="transcript-box">
+    <div id="transcript"></div>
+  </section>
+
+  <section id="action-bar">
+    <input id="text-field" type="text" placeholder="Say something to your companion..." autocomplete="off" />
+    <button id="submit-btn">Send</button>
+  </section>
+
+  <script src="/assets/app.js"></script>
+</body>
+</html>
