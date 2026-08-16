@@ -51,20 +51,6 @@ body {
   background: #f5a623;
 }
 
-#token-budget-line {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  font-size: 0.75rem;
-  color: #888;
-  margin-bottom: 12px;
-}
-
-#token-budget-bar {
-  width: 140px;
-}
-
 #stat-bars {
   display: flex;
   gap: 16px;

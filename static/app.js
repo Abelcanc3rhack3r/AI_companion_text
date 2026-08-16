@@ -8,8 +8,6 @@ const happinessBar = document.getElementById("happiness-bar");
 const patienceBar = document.getElementById("patience-bar");
 const statusDot = document.getElementById("gemini-status-dot");
 const statusText = document.getElementById("gemini-status-text");
-const tokenBar = document.getElementById("token-budget-bar");
-const tokenText = document.getElementById("token-budget-text");
 
 function appendMessage(text, cssClass) {
   const bubble = document.createElement("div");
@@ -35,9 +33,6 @@ async function refreshStatus() {
       statusDot.className = "off";
       statusText.textContent = "Offline mode (Week 1 rule engine — add GEMINI_API_KEY for full Week 3 brain)";
     }
-    tokenBar.value = data.tokens_used;
-    tokenBar.max = data.token_limit;
-    tokenText.textContent = `${data.tokens_used.toLocaleString()} / ${data.token_limit.toLocaleString()} lifetime tokens used`;
   } catch (err) {
     statusText.textContent = "backend unreachable";
   }
